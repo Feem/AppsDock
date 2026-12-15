@@ -1,0 +1,16 @@
+# macOS and build output
+.DS_Store
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+/dist/
+*.dSYM/
+*.app/
+
+# Local files
+/evidence/
+*.local.json
+local.appsdock.*.json
+.env
+.env.*
